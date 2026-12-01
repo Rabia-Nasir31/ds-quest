@@ -922,7 +922,9 @@ reg('hash',{title:'Hash Map Harbor',short:'Hash Map',color:'#ff7a1a',blurb:'An a
  newG()}});
 
 /* ================= BINARY SEARCH TREE ================= */
-const BST_JAVA=`public class BST {
+const BST_JAVA=`import java.util.*;
+
+public class BST {
     private static class Node {
         int key;
         Node left, right;          // two links instead of one
@@ -3258,7 +3260,9 @@ reg('ai',{title:'Data Structures in AI',short:'DS in AI',color:'#ffc23d',blurb:'
   $('#tokout',el).innerHTML=out.map(([t,id],k)=>`<span class="chip" style="background:${id<0?'var(--pink)':COLORS[k%COLORS.length]};color:#0b1a2b">${esc(t)} <small>#${id}</small></span>`).join('');$('#tokinfo',el).textContent=`${out.length} tokens, ${steps} trie steps. The trie has ${nodes} nodes for ${VOCAB.length} tokens.`};$('#tokin',el).oninput=tok;tok()}});
 
 /* ================= FRONTIER: advanced & latest ================= */
-const BLOOM_JAVA=`class BloomFilter {
+const BLOOM_JAVA=`import java.util.*;
+
+class BloomFilter {
     private final BitSet bits;
     private final int m, k;
     BloomFilter(int m, int k) { this.m = m; this.k = k; bits = new BitSet(m); }
